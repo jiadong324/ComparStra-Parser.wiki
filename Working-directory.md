@@ -1,6 +1,4 @@
 
-## Working directory
-
 ### Directory overview
 
 The tree view of all subdirectories under your working directory ```reproduce_data````.
